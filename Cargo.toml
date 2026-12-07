@@ -1,4 +1,3 @@
-cat << 'EOF' > Cargo.toml
 [package]
 name = "super-kart-3d"
 version = "0.1.0"
@@ -18,4 +17,3 @@ path = "api/profile.rs"
 [[bin]]
 name = "save"
 path = "api/save.rs"
-EOF
